@@ -1,16 +1,32 @@
-## Hi there 👋
+# Greetings, I'm DonaldBagel
 
-<!--
-**DonaldBagel/DonaldBagel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ctrl+C, Ctrl+V enthusiast. Mobile developer.
 
-Here are some ideas to get you started:
+> Morning! Machine learning engineer 📷
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Away from the keyboard
+
+- Into home labs
+- Always up for a good book recommendation
+
+### What I'm up to
+
+- 📚 Learning Ruby and Haskell
+- 🔨 Building a browser extension
+- 📍 Around Quebec City, Canada
+
+### Tech I use
+
+- Rust
+- JavaScript
+- Go & Docker
+- JavaScript & React
+- Scala
+- Swift
+- Elixir
+
+### Spoken languages
+
+- Speaks Croatian & Latvian
+
+_Cheers!_
